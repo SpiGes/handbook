@@ -97,7 +97,7 @@ Der Betrieb bearbeitet die Prüfergebnisse nun autonom und korrigiert die Daten 
 
 1. In den quadratischen Feldern können Sie mehrere Regeln oder mehrere Fälle pro Regel auswählen.
 2. In dieser Rubrik sehen Sie eine Beschreibung des Fehlers. Sie können auch mehr Details sehen, indem Sie auf den Fehler in der Rubrik „Fall-Id“ klicken.
-3. In dieser Rubrik sehen Sie, ob der Fehler noch «offen» ist, bereits gelöst ist («OK») oder definitiv als «Fehler» beurteilt wurde vom Kanton.
+3. In dieser Rubrik sehen Sie, ob der Fehler noch «offen» ist, bereits gelöst ist («OK») oder definitiv als «Fehler» vom Kanton beurteilt wurde.
 4. Hier können Sie kommentieren (indem Sie auf das Feld „Sprechblase“ klicken). Kommentare werden auf die Gesamtheit der Fehler pro Regel angewendet, wenn Sie auf Stufe Regel kommentieren. Sie können auch pro Einzelfall oder für mehrere Einzelfälle innerhalb derselben Regel einen Kommentar erfassen, indem Sie die Fälle selektieren.
 5. Hier können Sie die selektierten Fälle herunterladen.
 
