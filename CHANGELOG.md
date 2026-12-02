@@ -2,6 +2,14 @@
 
 All notable changes to the SpiGes documentation will be documented in this file.
 
+## [0.42.0] - 2026.12.02
+
+### New
+
+#### Documentation
+
+- New content added
+
 ## [0.41.0] - 2026.11.05
 
 ### New

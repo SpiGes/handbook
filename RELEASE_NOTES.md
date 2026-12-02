@@ -1,12 +1,12 @@
-# Release Notes - SpiGes Documentation Version [0.41.0]
+# Release Notes - SpiGes Documentation Version [0.42.0]
 
-## Release Date: 2026.11.05
+## Release Date: 2026.12.02
 
 ### New
 
 #### Documentation
 
-- [#379](https://github.com/SpiGes/handbook/issues/379) - update_img_itarkprozess
+- New content added
 
 ## Contributors
 
