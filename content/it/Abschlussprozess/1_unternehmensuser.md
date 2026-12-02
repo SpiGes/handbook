@@ -13,7 +13,7 @@ Verrà spiegato come aprire il riepilogo della finalizzazione, come consultare i
 
 ### Requisiti per la finalizzazione
 
-Il processo di finalizzazione può essere avviato non appena tutte le parti della rilevazione relativa all’impresa ospedaliera elencate nella colonna "Finalizzazione" sono contrassegnate con lo stato "Pronto". Se questa condizione è soddisfatta, si attiverà il pulsante **Finalizzare** viene attivato.
+Il processo di finalizzazione può essere avviato non appena tutte le parti della rilevazione relativa all’impresa ospedaliera elencate nella colonna "Risultato" sono contrassegnate con lo stato "Pronto". Se questa condizione è soddisfatta, si attiverà il pulsante **Finalizzare** viene attivato.
 
 {{<insertImage image="imprese-01.png" class="edge max-w-90">}}
 
