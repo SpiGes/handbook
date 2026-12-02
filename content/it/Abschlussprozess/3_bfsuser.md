@@ -1,20 +1,20 @@
 ---
-title: Abschlussprozess für BFS User
+title: Procedura di finalizzazione per gli utenti dell’UST
 slug: bfsuser
-description: "Auf dieser Seite erklären wir Ihnen, wie Sie als BFS-User den Abschlussprozess auf der SpiGes-Plattform durchführen."
+description: "Su questa pagina viene illustrato come gli utenti dell’UST possono eseguire il processo di finalizzazione sulla piattaforma SpiGes."
 weight: 80
 type: docs
 keywords: []
 ---
 
-## Prüfprotokoll akzeptieren und den Abschluss finalisieren
+## Accettare il rapporto di ispezione e finalizzare il processo
 
-Um den Abschluss zu finalisieren, muss der BFS User ebenfalls das Prüfprotokoll akzeptieren und anschliessend das Unternehmen abschliessen.
+Per completare il processo di finalizzazione, anche l’utente dell’UST deve anche accettare il rapporto di ispezione per poi finalizzare la rilevazione relativa all’impresa ospedaliera.
 
-### Unternehmen final abschliessen
+### Finalizzare definitivamente la rilevazione relativa all’impresa ospedaliera
 
-Nachdem das Prüfprotokoll akzeptiert wurde, kann der BFS User den Button **Abschliessen** betätigen. Dadurch wird der Abschlussprozess endgültig beendet und der Status des Unternehmens wechselt auf **OK**.
+Una volta accettato il rapporto di ispezione, l’utente dell’UST può cliccare sul pulsante **Finalizzare**. In questo modo il processo di finalizzazione viene definitivamente completato e lo stato dell’impresa ospedaliera passa a **OK**.
 
-### Finale Version des ITAR_K exportieren
+### Esportare la versione finale dell’ITAR_K®
 
-Wenn ein Unternehmen final abgeschlossen ist, kann die finale Version des ITAR_K exportiert werden.
+Una volta finalizzata definitivamente la rilevazione relativa all’impresa ospedaliera, è possibile esportare la versione definitiva dell’ITAR_K®.

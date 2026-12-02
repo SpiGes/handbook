@@ -15,6 +15,6 @@ Um den Abschluss zu finalisieren, muss der BFS User ebenfalls das Prüfprotokoll
 
 Nachdem das Prüfprotokoll akzeptiert wurde, kann der BFS User den Button **Abschliessen** betätigen. Dadurch wird der Abschlussprozess endgültig beendet und der Status des Unternehmens wechselt auf **OK**.
 
-### Finale Version des ITAR_K exportieren
+### Finale Version des ITAR_K® exportieren
 
-Wenn ein Unternehmen final abgeschlossen ist, kann die finale Version des ITAR_K exportiert werden.
+Wenn ein Unternehmen final abgeschlossen ist, kann die finale Version des ITAR_K® exportiert werden.

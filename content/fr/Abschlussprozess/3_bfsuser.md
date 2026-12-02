@@ -15,6 +15,6 @@ Pour finaliser la clôture, l'utilisateur OFS doit également accepter le rappor
 
 Une fois le rapport d'inspection accepté, l'utilisateur OFS peut cliquer sur le bouton **Clôturer**. Cela met définitivement fin au processus de clôture et le statut de l'entreprise passe à **OK**.
 
-### Exporter la version finale de l'ITAR_K
+### Exporter la version finale de l'ITAR_K®
 
-Lorsqu'une entreprise est définitivement clôturée, la version finale d'ITAR_K peut être exportée.
+Lorsqu'une entreprise est définitivement clôturée, la version finale d'ITAR_K® peut être exportée.
