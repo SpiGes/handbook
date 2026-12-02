@@ -37,7 +37,7 @@ Una volta che non ci sono più errori in sospeso, la verifica della plausibilit�
 -->
 ## Controllo dei casi singoli, visualizzazione del Cantone
 
-{{<insertImage image="einzelfallpruefung-kanton_it.png" class="edge max-w-90">}}
+{{<insertImage image="einzelfallpruefung-kanton_it.jpg" class="edge max-w-90">}}
 
 1. Selezionando la casella accanto all’ID di controllo è possibile selezionare più errori.
 2. Questa colonna contiene la descrizione degli errori. È inoltre possibile visualizzare ulteriori dettagli facendo clic sull’errore nella colonna «ID caso».
@@ -47,13 +47,13 @@ Una volta che non ci sono più errori in sospeso, la verifica della plausibilit�
 
 ### Commenti e ordine di visualizzazione
 
-{{<insertImage image="kommentare-sortierung_it.png" class="edge max-w-90">}}
+{{<insertImage image="kommentare-sortierung_it.jpg" class="edge max-w-90">}}
 
 1. Qui è possibile inserire commenti (cliccando sulla vignetta). Se non è stato selezionato alcun errore, tutti gli errori relativi a questa regola vengono selezionati e commentati automaticamente. Se sono stati selezionati degli errori, il commento si applica invece a tali errori.
 2. Qui è possibile salvare l’ordine di visualizzazione. È possibile impostarlo cliccando sulle intestazioni delle colonne (ID controllo, tipo, descrizione, stato e ultimo commento). L’ordine di visualizzazione viene mantenuto anche dopo aver effettuato il logout ed effettuato nuovamente l’accesso.
 
 ### Azioni per singoli errori
 
-{{<insertImage image="einzelfehler-aktionen_it.png" class="edge max-w-90">}}
+{{<insertImage image="einzelfehler-aktionen_it.jpg" class="edge max-w-90">}}
 
 1. Se si desidera eseguire un’azione (accettare, commentare, scaricare il rapporto di verifica o segnalare un errore) relativa a un singolo errore, è possibile eseguirla direttamente nella riga corrispondente all’errore.
