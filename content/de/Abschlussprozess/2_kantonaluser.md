@@ -50,4 +50,4 @@ Nach der jeweiligen Akzeptierung des Prüfprotokolls klicken sowohl der administ
 
 ### Abschluss beim Kanton beendet
 
-Erst wenn beide Rollen das Unternehmen abgeschlossen haben, wechselt der Status zu **Pendent**. Der Rollover-Text zum Status lautet: «Das BFS hat noch nicht abgeschlossen.» Damit ist der kantonale Teil abgeschlossen. Der vollständige Abschluss durch das BFS steht noch aus.
+Erst wenn beide Rollen das Unternehmen abgeschlossen haben, wechselt der Status zu **«Pendent»**. Der Rollover-Text zum Status lautet: «Das BFS hat noch nicht abgeschlossen.» Damit ist der kantonale Teil abgeschlossen. Der vollständige Abschluss durch das BFS steht noch aus.

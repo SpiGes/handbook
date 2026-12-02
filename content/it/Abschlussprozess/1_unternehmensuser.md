@@ -71,7 +71,7 @@ Cliccando su **Sì**, si conferma che i dati sono definitivi e che le verifiche 
 - Viene inviata un’e-mail al Cantone con la richiesta di proseguire con il processo di finalizzazione.
 - Il file ITAR_K® definitivo e firmato potrà essere scaricato non appena il processo di finalizzazione sarà stato completato ed è contrassegnato con lo stato **OK**.
 
-Stato **"In sospeso":** Una volta data la conferma, l’utente dell’impresa ha completato la sua parte del processo di finalizzazione. Tuttavia, i processi di finalizzazione da parte del Cantone o dell’UST devono ancora essere effettuati. Ecco perché la schermata di riepilogo della finalizzazione mostra lo stato "In sospeso". È quindi evidente che il processo di finalizzazione non spetta più all’utente dell’impresa ospedaliera.
+**Stato "In sospeso":** Una volta data la conferma, l’utente dell’impresa ha completato la sua parte del processo di finalizzazione. Tuttavia, i processi di finalizzazione da parte del Cantone o dell’UST devono ancora essere effettuati. Ecco perché la schermata di riepilogo della finalizzazione mostra lo stato "In sospeso". È quindi evidente che il processo di finalizzazione non spetta più all’utente dell’impresa ospedaliera.
 
 {{<insertImage image="imprese-09.png" class="edge max-w-90">}}
 

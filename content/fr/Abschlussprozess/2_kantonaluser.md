@@ -50,4 +50,4 @@ Une fois le rapport d'inspection accepté par les deux parties, l'utilisateur ca
 
 ### Clôture au niveau cantonal terminée
 
-Ce n'est que lorsque les deux rôles ont clôturé le dossier que le statut passe à **En attente**. Le texte d'explication associé à ce statut est : « L'OFS n'a pas encore clôturé le dossier. » La partie cantonale est ainsi terminée. La clôture complète par l'OFS est encore en attente.
+Ce n'est que lorsque les deux rôles ont clôturé le dossier que le statut passe à **«En attente»**. Le texte d'explication associé à ce statut est : « L'OFS n'a pas encore clôturé le dossier. » La partie cantonale est ainsi terminée. La clôture complète par l'OFS est encore en attente.

@@ -30,7 +30,7 @@ Per ogni ospedale bisogna rispondere alle domande su cure somatiche acute, psich
 
 {{<insertImage image="cantone-02.png" class="edge max-w-90">}}
 
-Una volta inserite le risposte alle domande sulle cure somatiche, psichiatria e riabilitazione, cliccare su **Salvare**.
+Una volta inserite le risposte alle domande sulle cure somatiche, psichiatria e riabilitazione, cliccare su **Salva**.
 
 {{<insertImage image="cantone-03.png" class="edge max-w-90">}}
 
@@ -38,16 +38,16 @@ La rilevazione relativa all’impresa potrà essere finalizzata solo una volta c
 
 ### Accettare il rapporto di ispezione
 
-Una volta risposto alle domande di benchmarking, l’utente amministrativo cantonale può accettare il rapporto di ispezione. Anche l’utente statistico cantonale deve accettare il rapporto di ispezione. Confermare cliccando su «Sì». A quel punto, i commenti inseriti nel rapporto di ispezione non potranno più essere modificati.
+Una volta risposto alle domande di benchmarking, l’utente amministrativo cantonale può accettare il rapporto di ispezione. Anche l’utente statistico cantonale deve accettare il rapporto di ispezione. Confermare cliccando su **Sì**. A quel punto, i commenti inseriti nel rapporto di ispezione non potranno più essere modificati.
 
 {{<insertImage image="cantone-04.png" class="edge max-w-90">}}
 
 ### Finalizzare la rilevazione relativa all’impresa ospedaliera
 
-Dopo aver accettato il rapporto di ispezione, sia l’utente amministrativo che quello statistico cantonale devono cliccare su **Finalizzare**. Confermare la finalizzazione cliccando su "Sì".
+Dopo aver accettato il rapporto di ispezione, sia l’utente amministrativo che quello statistico cantonale devono cliccare su **Finalizza**. Confermare la finalizzazione cliccando su **Sì**.
 
 {{<insertImage image="cantone-05.png" class="edge max-w-90">}}
 
 ### Concludere il processo di finalizzazione a livello di Cantone
 
-Solo quando entrambi i ruoli avranno finalizzato la rilevazione relativa all’impresa ospedaliera, lo stato passerà a **In sospeso**. Il testo esplicativo che appare al passaggio del mouse sullo stato è il seguente: "L’Ufficio federale di statistica non ha ancora finalizzato." A questo punto la parte cantonale del processo di finalizzazione è conclusa. La finalizzazione completa da parte dell’UST non è ancora stata effettuata.
+Solo quando entrambi i ruoli avranno finalizzato la rilevazione relativa all’impresa ospedaliera, lo stato passerà a **"In sospeso"**. Il testo esplicativo che appare al passaggio del mouse sullo stato è il seguente: "L’Ufficio federale di statistica non ha ancora finalizzato." A questo punto la parte cantonale del processo di finalizzazione è conclusa. La finalizzazione completa da parte dell’UST non è ancora stata effettuata.
