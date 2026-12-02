@@ -1,92 +1,93 @@
 ---
-title: Abschlussprozess für Unternehmensuser
+title: Processo di finalizzazione per gli utenti delle imprese
 slug: unternehmensuser
-description: "Auf dieser Seite erklären wir Ihnen, wie Sie als Unternehmensuser den Abschlussprozess auf der SpiGes-Plattform durchführen."
+description: "Su questa pagina viene illustrato come gli utenti delle imprese ospedaliere possono eseguire il processo di finalizzazione sulla piattaforma SpiGes."
 weight: 60
 type: docs
 keywords: []
 ---
 
-## Prüfprotokoll prüfen, akzeptieren und das Unternehmen abschliessen
+## Verificare il rapporto di ispezione, accettarlo e chiudere la rilevazione relativa all’impresa
 
- Sie erfahren, wie Sie die Abschlussansicht öffnen, das Prüfprotokoll einsehen, kommentieren und akzeptieren und den Abschluss des Unternehmens bestätigen.
+Verrà spiegato come aprire il riepilogo della finalizzazione, come consultare il rapporto di ispezione, come aggiungervi commenti e accettarlo, nonché come confermare la finalizzazione per la propria impresa ospedaliera.
 
-### Voraussetzungen für den Abschluss
+### Requisiti per la finalizzazione
 
-Der Abschlussprozess kann gestartet werden, sobald alle aufgeführten Erhebungsteile des Unternehmens in der Spalte Abschluss den Zustand «Bereit» erreicht haben. Ist diese Voraussetzung erfüllt, wird der Button **Abschluss** aktiviert.
+Il processo di finalizzazione può essere avviato non appena tutte le parti della rilevazione relativa all’impresa ospedaliera elencate nella colonna "Finalizzazione" sono contrassegnate con lo stato "Pronto". Se questa condizione è soddisfatta, si attiverà il pulsante **Finalizzare** viene attivato.
 
-{{<insertImage image="unternehmen-01.png" class="edge max-w-90">}}
+{{<insertImage image="imprese-01.png" class="edge max-w-90">}}
 
-### Abschlussansicht öffnen
+### Aprire il riepilogo della finalizzazione
 
-Klicken Sie auf **Abschluss**. Sie gelangen in die Abschlussansicht des Unternehmens. Dort werden die zugehörigen Spitäler mit ihrem Abschlusszustand und dem Zustand des Prüfprotokolls angezeigt.
+Cliccando su **Finalizzare** si accede alla schermata di riepilogo della finalizzazione per la propria impresa ospedaliera. In questo riepilogo sono visualizzati gli ospedali facenti parte dell’impresa con il loro stato di finalizzazione e lo stato del rapporto di ispezione.
 
-{{<insertImage image="unternehmen-02.png" class="edge max-w-90">}}
+{{<insertImage image="imprese-02.png" class="edge max-w-90">}}
 
-**Hinweis:** Der Button **Abschliessen** ist zunächst deaktiviert. Er wird erst aktiviert, nachdem das Prüfprotokoll akzeptiert wurde.
+**Nota:** all’inizio il pulsante **Finalizzare** non è attivo. Verrà attivato solo una volta accettato il rapporto di ispezione.
 
-### Prüfprotokoll einsehen
+### Visualizzare il rapporto di ispezione
 
-Öffnen Sie bei der gewünschten Zeile das Aktionsmenü über die drei Punkte. Klicken Sie anschliessend auf **Prüfprotokoll**.
+Posizionarsi sulla riga desiderata e aprire il menu delle azioni cliccando sui tre puntini. Cliccare quindi su **rapporto di ispezione**.
 
-{{<insertImage image="unternehmen-03.png" class="edge max-w-90">}}
+{{<insertImage image="imprese-03.png" class="edge max-w-90">}}
 
-### Prüfprotokoll prüfen
+### Controllare il rapporto di ispezione
 
-Das Prüfprotokoll enthält allgemeine Informationen sowie die Ergebnisse der Kennzahlen- und Einzelfallprüfungen. Sobald der Kantonsuser die Benchmarking-Fragen erfasst hat, können diese ebenfalls im Prüfprotokoll eingesehen werden. Allfällige Kommentare des Kantonsusers und des BFS-Users werden im Prüfprotokoll ergänzt und können vom Unternehmensuser eingesehen werden. Das Prüfprotokoll ist erst endgültig, wenn der Abschlussprozess vollständig durchlaufen wurde.
+Il rapporto di ispezione contiene informazioni generali e i risultati delle verifiche degli indicatori e dei singoli casi. Non appena l’utente cantonale ha inserito le domande di benchmarking, queste possono essere visualizzate anche nel rapporto di ispezione. Eventuali commenti da parte dell’utente cantonale e dell’utente dell’UST vengono inseriti nel rapporto di ispezione e possono essere consultati dall’utente dell’impresa ospedaliera. Il rapporto di ispezione è definitivo solo una volta completata l’intera procedura di finalizzazione.
 
-{{<insertImage image="unternehmen-04.png" class="edge max-w-90">}}
+{{<insertImage image="imprese-04.png" class="edge max-w-90">}}
 
-Über **Drucken** können Sie das Prüfprotokoll als PDF ausgeben. Mit **Akzeptieren** kann es nach der Prüfung akzeptiert werden.
+Cliccando su **Stampare** è possibile salvare il rapporto di ispezione in formato .pdf. Cliccando su **Accettare**, è possibile accettare il rapporto al termine della verifica.
 
-### Prüfprotokoll kommentieren
+### Aggiungere commenti nel rapporto di ispezione
 
-Solange das Prüfprotokoll noch nicht akzeptiert ist, können Sie im Aktionsmenü **Kommentar** auswählen. Erfassen Sie den gewünschten Kommentar und klicken Sie auf **Speichern**.
+Finché il rapporto di ispezione non è stato accettato, è possibile aggiungere commenti selezionando il pulsante **Commento** dal menu delle azioni. Inserire il commento desiderato e cliccare su **Salvare**.
 
-{{<insertImage image="unternehmen-05.png" class="edge max-w-90">}}
+{{<insertImage image="imprese-05.png" class="edge max-w-90">}}
 
-**Wichtig:** Sobald das Prüfprotokoll akzeptiert wurde, können dazu keine neuen Kommentare mehr erfasst und bestehende Kommentare nicht mehr geändert werden. Erfassen Sie deshalb alle erforderlichen Hinweise vor der Akzeptierung.
+**Importante:** una volta accettato il rapporto di verifica, non è più possibile inserire nuovi commenti né modificare quelli esistenti. Si prega quindi di inserire tutte le informazioni necessarie prima di accettare il rapporto.
 
-### Prüfprotokoll akzeptieren
+### Accettare il rapporto di ispezione
 
-Wenn Sie das Prüfprotokoll vollständig geprüft und alle notwendigen Kommentare erfasst haben, wählen Sie im Aktionsmenü **Akzeptieren** oder klicken Sie in der Prüfprotokollansicht auf **Akzeptieren**. Die Plattform zeigt einen Bestätigungsdialog an. Mit **Ja** akzeptieren Sie das Prüfprotokoll verbindlich.
+Dopo aver controllato integralmente il rapporto di ispezione e aver inserito tutti i commenti necessari, selezionare **Accettare** dal menu delle azioni oppure cliccare su **Accettare** nella schermata di riepilogo del rapporto di ispezione. Appare così una finestra di dialogo per confermare l’accettazione. Cliccando su **Sì**, il rapporto viene accettato in maniera vincolante.
 
-{{<insertImage image="unternehmen-06.png" class="edge max-w-90">}}
+{{<insertImage image="imprese-06.png" class="edge max-w-90">}}
 
-Nach der Bestätigung wechselt der Zustand des Prüfprotokolls von **Nicht akzeptiert** zu **Akzeptiert**. Gleichzeitig wird der Button **Abschliessen** aktiviert.
+Una volta data la conferma, lo stato del rapporto di ispezione passa da **Non accettato** ad **Accettato**. Allo stesso tempo si attiva il pulsante **Finalizzare**.
 
-{{<insertImage image="unternehmen-07.png" class="edge max-w-90">}}
+{{<insertImage image="imprese-07.png" class="edge max-w-90">}}
 
-### Unternehmen abschliessen
+### Finalizzare la rilevazione relativa all’impresa ospedaliera
 
-Klicken Sie auf **Abschliessen**. Die Plattform zeigt einen Bestätigungsdialog mit den Auswirkungen des Abschlusses an.
+Cliccare su "Finalizzare". Si apre quindi una finestra di dialogo dove sono elencate le conseguenze della finalizzazione e dove si chiede di confermare se si vuole procedere o meno.
 
-{{<insertImage image="unternehmen-08.png" class="edge max-w-90">}}
+{{<insertImage image="imprese-08.png" class="edge max-w-90">}}
 
-Mit **Ja** bestätigen Sie, dass die Daten definitiv und die Prüfungen abgeschlossen sind. Der Abschluss durch den Unternehmensuser hat folgende Auswirkungen:
+Cliccando su **Sì**, si conferma che i dati sono definitivi e che le verifiche sono state completate. La finalizzazione da parte dell’utente dell’impresa ospedaliera comporta le seguenti conseguenze:
 
-- Es sind keine weiteren Uploads mehr möglich.
-- Die Chatfunktionen zu den Prüfungen werden deaktiviert.
-- Die erhebungsbezogene Kommunikation bleibt weiterhin verfügbar.
-- Der Kanton wird per E-Mail aufgefordert, den Abschluss auf seiner Seite fortzuführen.
-- Das definitive, signierte ITAR_K kann heruntergeladen werden, sobald der Abschlussprozess vollständig abgeschlossen ist und den Zustand **OK** erreicht hat.
+- Non è più possibile effettuare ulteriori caricamenti.
+- Le funzioni di chat relative alle verifiche vengono disattivate.
+- Lo spazio dove inserire eventuali comunicazioni relative alla rilevazione rimane disponibile.
+- Viene inviata un’e-mail al Cantone con la richiesta di proseguire con il processo di finalizzazione.
+- Il file ITAR_K definitivo e firmato potrà essere scaricato non appena il processo di finalizzazione sarà stato completato ed è contrassegnato con lo stato **OK**.
 
-**Status «Pendent»:** Nach der Bestätigung hat der Unternehmensuser abgeschlossen. Der Abschluss durch den Kanton beziehungsweise das BFS steht jedoch noch aus. Die Abschlussansicht zeigt nun den Zustand «Pendent». Damit ist ersichtlich, dass der Abschlussprozess nicht mehr beim Unternehmensuser liegt.
+**Stato "In sospeso":** Una volta data la conferma, l’utente dell’impresa ha completato la sua parte del processo di finalizzazione. Tuttavia, i processi di finalizzazione da parte del Cantone o dell’UST devono ancora essere effettuati. Ecco perché la schermata di riepilogo della finalizzazione mostra lo stato "In sospeso". È quindi evidente che il processo di finalizzazione non spetta più all’utente dell’impresa ospedaliera.
 
-{{<insertImage image="unternehmen-09.png" class="edge max-w-90">}}
+{{<insertImage image="imprese-09.png" class="edge max-w-90">}}
 
-### Weiterer Ablauf im Zustand «Pendent»
+### Come procedere se lo stato è "In sospeso"
 
-Für den Unternehmensuser sind vorerst keine weiteren Schritte erforderlich. Warten Sie, bis die anderen beteiligten Akteure ihre Aufgaben erledigt und den vollständigen Abschlussprozess durchlaufen haben.
+Per il momento all’utente dell’impresa ospedaliere non occorre fare altro. Deve solo attendere che gli altri soggetti coinvolti abbiano portato a termine i propri compiti e l’intero processo di finalizzazione.
 
-Sie werden per E-Mail informiert, sobald der BFS-User Ihr Unternehmen vollständig abgeschlossen hat. Nach dem Abschluss durch den Kanton erfolgt keine separate Benachrichtigung an den Unternehmensuser. Erst wenn alle erforderlichen Akteure abgeschlossen haben, ist der vollständige Abschlussprozess beendet.
+Riceverà una notifica via e-mail non appena l’utente dell’UST avrà finalizzato il processo per la sua impresa ospedaliera. L’utente dell’impresa non riceverà invece alcuna notifica quando il Cantone finalizzerà a sua volta il processo. Solo quando tutti gli attori coinvolti avranno portato a termine i loro compiti, il processo di finalizzazione sarà definitivamente concluso.
 
-### Übersicht der Zustände
+### Riepilogo degli stati
 
-| Zustand | Bedeutung | Nächster Schritt |
+| Stato | Significato | Tappa successiva |
 |---|---|---|
-| **Offen** | Der Abschlussprozess wurde noch nicht gestartet oder die Voraussetzungen für den Abschluss sind noch nicht erfüllt. | Offene Arbeiten abschliessen. |
-| **Bereit** | Alle erforderlichen Erhebungsteile haben den Abschlusszustand «Bereit». | Abschlussansicht öffnen und Prüfprotokoll prüfen. |
-| **Pendent** | Der Unternehmensuser hat abgeschlossen. Der Abschluss durch Kanton beziehungsweise BFS steht noch aus. | Vollständigen Abschluss abwarten. |
-| **OK** | Alle Akteure haben das Unternehmen abgeschlossen. | Der Abschlussprozess ist vollständig beendet. |
+| **In corso** | Il processo di finalizzazione non è ancora stato avviato oppure i requisiti per la finalizzazione non sono ancora stati soddisfatti. | Portare a termine i lavori ancora in corso. |
+| **Pronto** | Tutte le parti della rilevazione necessarie sono contrassegnate con lo stato «Pronto». | Aprire il riepilogo della finalizzazione e controllare il rapporto di ispezione. |
+| **In sospeso** | L’utente dell’impresa ospedaliera ha completato la parte del processo di finalizzazione che era di sua competenza. La finalizzazione da parte del Cantone e quella da parte dell’UST è ancora in sospeso. | Attendere la finalizzazione definitiva. |
+| **OK** | Tutti i soggetti coinvolti hanno finalizzato la rilevazione relativa all’impresa ospedaliera. | Il processo di finalizzazione è stato completato. |
+
 
