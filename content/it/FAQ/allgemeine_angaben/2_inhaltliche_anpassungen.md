@@ -52,9 +52,9 @@ Queste informazioni sono riportate nel {{<link url="https://www.bfs.admin.ch/bfs
 {{</listItem>}}
 
 {{<listItem>}}
-Qual è il contenuto del rapporto di verifica?
+Qual è il contenuto del rapporto di ispezione?
 {{<collapsibleBlock groupId="contenu">}}
-Il contenuto esatto del rapporto di verifica dipende dalle verifiche che sono attualmente in fase di elaborazione all'interno di un gruppo di lavoro in cui sono rappresentati tutti gli stakeholder. In sostanza, il rapporto di verifica contiene tutte le verifiche che sono state avviate e le motivazioni ufficiali relative a tali verifiche (un estratto della chat relativa alla verifica).
+Il contenuto esatto del rapporto di ispezione dipende dalle verifiche che sono attualmente in fase di elaborazione all'interno di un gruppo di lavoro in cui sono rappresentati tutti gli stakeholder. In sostanza, il rapporto di ispezione contiene tutte le verifiche che sono state avviate e le motivazioni ufficiali relative a tali verifiche (un estratto della chat relativa alla verifica).
 {{</collapsibleBlock>}}
 {{</listItem>}}
 

@@ -21,7 +21,7 @@ SpiGes utilizza il ponte di sintonizzazione della CDS / di REKOLE®.
 {{<listItem>}}
 All'interno dell'UST, dove sono integrate le motivazioni delle delimitazioni? Come funziona?
 {{<collapsibleBlock groupId="abstimmungsbrucke">}}
-Le motivazioni vengono registrate come verifica in SpiGes. In altre parole, se un importo secondo CoFi non corrisponde a quello secondo COAZ, occorre motivarne la differenza. Tali motivazioni vengono poi utilizzate anche altrove, ad esempio per il rapporto di verifica e per l'ITAR_K® o anche per il ponte di sintonizzazione della CDS.
+Le motivazioni vengono registrate come verifica in SpiGes. In altre parole, se un importo secondo CoFi non corrisponde a quello secondo COAZ, occorre motivarne la differenza. Tali motivazioni vengono poi utilizzate anche altrove, ad esempio per il rapporto di ispezione e per l'ITAR_K® o anche per il ponte di sintonizzazione della CDS.
 {{</collapsibleBlock>}}
 {{</listItem>}}
 
