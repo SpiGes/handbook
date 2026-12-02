@@ -1,53 +1,53 @@
 ---
-title: Abschlussprozess für kantonale User
+title: Processo di finalizzazione per gli utenti cantonali
 slug: kantonaluser
-description: "Auf dieser Seite erklären wir Ihnen, wie Sie als kantonaler User den Abschlussprozess auf der SpiGes-Plattform durchführen."
+description: "Su questa pagina viene illustrato come gli utenti cantonali possono eseguire il processo di finalizzazione sulla piattaforma SpiGes."
 weight: 70
 type: docs
 keywords: []
 ---
 
-## Benchmarking-Fragen beantworten, Prüfprotokoll akzeptieren und Unternehmen abschliessen
+## Rispondere alle domande di benchmarking, accettare il rapporto di ispezione e chiudere la rilevazione relativa all’impresa ospedaliera
 
-Am kantonalen Abschluss sind zwei Geschäftsrollen beteiligt. Die Reihenfolge ihrer Abschlüsse spielt keine Rolle: Beide Usertypen können nacheinander oder parallel arbeiten.
+Al processo di finalizzazione da parte del Cantone partecipano due ruoli distinti. L’ordine nel quale eseguono la finalizzazione non ha importanza. Entrambe le tipologie di utenti possono lavorare una dopo l’altra oppure in parallelo.
 
-### Rollen und Aufgaben
+### Ruoli e compiti
 
-| Geschäftsrolle | Aufgaben |
+| Ruolo | Compiti |
 |---|---|
-| `KT_Admin_Abschlussuser` | Benchmarking-Fragen für jedes Spital beantworten und speichern, Prüfprotokoll akzeptieren und Unternehmen abschliessen. |
-| `KT_ErhV(stat_Abschlussuser)` | Prüfprotokoll akzeptieren und Unternehmen abschliessen. |
+|`KT_Admin_Abschlussuser` | Rispondere alle domande di benchmarking per ogni ospedale e salvarle, accettare il rapporto di ispezione e finalizzare la rilevazione relativa all’impresa ospedaliera. |
+| `KT_ErhV(stat_Abschlussuser)` | Accettare il rapporto di ispezione e chiudere la rilevazione relativa all’impresa ospedaliera. |
 
-### Benchmarking-Fragen öffnen
+### Aprire le domande di benchmarking
 
-Der administrative kantonale User mit der Geschäftsrolle `KT_Admin_Abschlussuser` öffnet in der Abschlussansicht das Aktionsmenü des gewünschten Spitals. Mit einem Klick auf **Benchmarking-Fragen** werden die Fragen für dieses Spital geöffnet. Dieser Schritt ist für alle Spitäler des Unternehmens einzeln durchzuführen.
+Dalla schermata di riepilogo della finalizzazione, l’utente amministrativo cantonale con il ruolo aziendale `KT_Admin_Abschlussuser` apre il menu delle azioni dell’ospedale desiderato. Cliccando su **Domande di benchmarking** si aprono le domande relative a questo ospedale. La stessa procedura deve essere eseguita singolarmente per tutti gli ospedali dell’impresa.
 
-{{<insertImage image="kanton-01.png" class="edge max-w-90">}}
+{{<insertImage image="cantone-01.png" class="edge max-w-90">}}
 
-### Benchmarking-Fragen beantworten und speichern
+### Rispondere alle domande di benchmarking e salvarle
 
-Für jedes Spital sind die Fragen zu Akutsomatik, Psychiatrie und Rehabilitation zu beantworten. Optional kann zu jeder Antwort ein Kommentar erfasst werden.
+Per ogni ospedale bisogna rispondere alle domande su cure somatiche acute, psichiatria e riabilitazione. Se lo si desidera, è possibile inserire un commento per ogni risposta.
 
-{{<insertImage image="kanton-02.png" class="edge max-w-90">}}
+{{<insertImage image="cantone-02.png" class="edge max-w-90">}}
 
-Sobald die Fragen für Akutsomatik, Psychiatrie und Rehabilitation beantwortet sind, klicken Sie auf **Speichern**.
+Una volta inserite le risposte alle domande sulle cure somatiche, psichiatria e riabilitazione, cliccare su **Salvare**.
 
-{{<insertImage image="kanton-03.png" class="edge max-w-90">}}
+{{<insertImage image="cantone-03.png" class="edge max-w-90">}}
 
-Das Unternehmen kann erst abgeschlossen werden, wenn die Benchmarking-Fragen für alle zugehörigen Spitäler vollständig beantwortet und gespeichert wurden.
+La rilevazione relativa all’impresa potrà essere finalizzata solo una volta che le domande di benchmarking saranno state compilate integralmente e salvate per tutti gli ospedali dell’impresa.
 
-### Prüfprotokoll akzeptieren
+### Accettare il rapporto di ispezione
 
-Nach Abschluss der Benchmarking-Fragen kann der administrative kantonale User das Prüfprotokoll akzeptieren. Der statistische kantonale User muss das Prüfprotokoll ebenfalls akzeptieren. Bestätigen Sie den Dialog mit **Ja**. Danach kann ein vorhandener Kommentar zum Prüfprotokoll nicht mehr geändert werden.
+Una volta risposto alle domande di benchmarking, l’utente amministrativo cantonale può accettare il rapporto di ispezione. Anche l’utente statistico cantonale deve accettare il rapporto di ispezione. Confermare cliccando su «Sì». A quel punto, i commenti inseriti nel rapporto di ispezione non potranno più essere modificati.
 
-{{<insertImage image="kanton-04.png" class="edge max-w-90">}}
+{{<insertImage image="cantone-04.png" class="edge max-w-90">}}
 
-### Unternehmen abschliessen
+### Finalizzare la rilevazione relativa all’impresa ospedaliera
 
-Nach der jeweiligen Akzeptierung des Prüfprotokolls klicken sowohl der administrative als auch der statistische kantonale User auf **Abschliessen**. Bestätigen Sie den Abschlussdialog mit **Ja**.
+Dopo aver accettato il rapporto di ispezione, sia l’utente amministrativo che quello statistico cantonale devono cliccare su **Finalizzare**. Confermare la finalizzazione cliccando su "Sì".
 
-{{<insertImage image="kanton-05.png" class="edge max-w-90">}}
+{{<insertImage image="cantone-05.png" class="edge max-w-90">}}
 
-### Abschluss beim Kanton beendet
+### Concludere il processo di finalizzazione a livello di Cantone
 
-Erst wenn beide Rollen das Unternehmen abgeschlossen haben, wechselt der Status zu **Pendent**. Der Rollover-Text zum Status lautet: «Das BFS hat noch nicht abgeschlossen.» Damit ist der kantonale Teil abgeschlossen. Der vollständige Abschluss durch das BFS steht noch aus.
+Solo quando entrambi i ruoli avranno finalizzato la rilevazione relativa all’impresa ospedaliera, lo stato passerà a **In sospeso**. Il testo esplicativo che appare al passaggio del mouse sullo stato è il seguente: "L’Ufficio federale di statistica non ha ancora finalizzato." A questo punto la parte cantonale del processo di finalizzazione è conclusa. La finalizzazione completa da parte dell’UST non è ancora stata effettuata.

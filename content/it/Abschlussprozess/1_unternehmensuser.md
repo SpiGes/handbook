@@ -45,7 +45,7 @@ Finché il rapporto di ispezione non è stato accettato, è possibile aggiungere
 
 {{<insertImage image="imprese-05.png" class="edge max-w-90">}}
 
-**Importante:** una volta accettato il rapporto di verifica, non è più possibile inserire nuovi commenti né modificare quelli esistenti. Si prega quindi di inserire tutte le informazioni necessarie prima di accettare il rapporto.
+**Importante:** una volta accettato il rapporto di ispezione, non è più possibile inserire nuovi commenti né modificare quelli esistenti. Si prega quindi di inserire tutte le informazioni necessarie prima di accettare il rapporto.
 
 ### Accettare il rapporto di ispezione
 
