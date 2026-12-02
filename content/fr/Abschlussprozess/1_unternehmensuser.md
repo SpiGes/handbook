@@ -19,7 +19,7 @@ Le processus de clôture peut être lancé dès que toutes les parties du relev�
 
 ### Ouvrir la vue des clôtures
 
-Cliquez sur **Clôture**. Vous accédez alors à la vue des clôtures de l'entreprise. Les hôpitaux concernés y sont affichés avec leur statut et celui du rapport d'inspection.
+Cliquez sur **Clôturer**. Vous accédez alors à la vue des clôtures de l'entreprise. Les hôpitaux concernés y sont affichés avec leur statut et celui du rapport d'inspection.
 
 {{<insertImage image="enterprise-02.png" class="edge max-w-90">}}
 
@@ -41,7 +41,7 @@ La fonction **Imprimer** vous permet d'exporter le rapport d'inspection au forma
 
 ### Ajouter un commentaire au rapport d'inspection
 
-Tant que le rapport d'inspection n'a pas encore été accepté, vous pouvez sélectionner **Commentaire** dans le menu d'actions. Saisissez le commentaire souhaité, puis cliquez sur **Enregistrer**.
+Tant que le rapport d'inspection n'a pas encore été accepté, vous pouvez sélectionner **Commentaire** dans le menu d'actions. Saisissez le commentaire souhaité, puis cliquez sur **Sauvergarder**.
 
 {{<insertImage image="enterprise-05.png" class="edge max-w-90">}}
 
@@ -69,7 +69,7 @@ En cliquant sur **Oui**, vous confirmez que les données sont définitives et qu
 - Les fonctions de chat relatives aux contrôles sont désactivées.
 - La communication relative à l'enquête reste disponible.
 - Le canton est invité par e-mail à poursuivre la clôture de son côté.
-- Le fichier ITAR_K définitif et signé peut être téléchargé dès que le processus de clôture est entièrement terminé et a atteint le statut **OK**.
+- Le fichier ITAR_K® définitif et signé peut être téléchargé dès que le processus de clôture est entièrement terminé et a atteint le statut **OK**.
 
 **Statut «En attente» :** Après confirmation, l’utilisateur entreprise a clôturé le processus. La clôture par le canton ou par l’OFS est toutefois encore en attente. La vue de clôture affiche désormais le statut «En attente». Cela indique clairement que le processus de clôture ne relève plus de la responsabilité de l’utilisateur entreprise.
 

@@ -69,7 +69,7 @@ Mit **Ja** bestätigen Sie, dass die Daten definitiv und die Prüfungen abgeschl
 - Die Chatfunktionen zu den Prüfungen werden deaktiviert.
 - Die erhebungsbezogene Kommunikation bleibt weiterhin verfügbar.
 - Der Kanton wird per E-Mail aufgefordert, den Abschluss auf seiner Seite fortzuführen.
-- Das definitive, signierte ITAR_K kann heruntergeladen werden, sobald der Abschlussprozess vollständig abgeschlossen ist und den Zustand **OK** erreicht hat.
+- Das definitive, signierte ITAR_K® kann heruntergeladen werden, sobald der Abschlussprozess vollständig abgeschlossen ist und den Zustand **OK** erreicht hat.
 
 **Status «Pendent»:** Nach der Bestätigung hat der Unternehmensuser abgeschlossen. Der Abschluss durch den Kanton beziehungsweise das BFS steht jedoch noch aus. Die Abschlussansicht zeigt nun den Zustand «Pendent». Damit ist ersichtlich, dass der Abschlussprozess nicht mehr beim Unternehmensuser liegt.
 

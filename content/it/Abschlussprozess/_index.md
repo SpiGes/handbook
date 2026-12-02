@@ -25,7 +25,7 @@ Un’eventuale interruzione a questo punto annulla l’intero processo di finali
 
 {{<insertImage image="abschluss-erzwingen.png" class="edge max-w-90">}}
 
-Il fatto di forzare la finalizzazione deve rimanere un’eccezione e vi si deve fare ricorso solo nel caso in cui le persone responsabili non rispondano alle richieste di procedere autonomamente alla finalizzazione. I tre tipi di utente (utente statistico cantonale, utente amministrativo cantonale e superuser dell’UST) possono forzare la finalizzazione. Facendolo, il sistema imposta il livello sottostante su «Accettato» e lo finalizza secondo il processo descritto sopra.
+Il fatto di forzare la finalizzazione deve rimanere un’eccezione e vi si deve fare ricorso solo nel caso in cui le persone responsabili non rispondano alle richieste di procedere autonomamente alla finalizzazione. I tre tipi di utente (utente statistico cantonale, utente amministrativo cantonale e superuser dell’UST) possono forzare la finalizzazione. Facendolo, il sistema imposta il livello sottostante su "Accettato" e lo finalizza secondo il processo descritto sopra.
 
 La finalizzazione può essere avviata dall’utente dell’impresa ospedaliera solo dopo che l’impresa ha compilato tutti i campi obbligatori del questionario e solo una volta che il Cantone ha completato la verifica della plausibilità. A quel punto, nella colonna "Finalizzazione", lo stato dell’impresa passerà da "In corso" a "Pronto".
 
