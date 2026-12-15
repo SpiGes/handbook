@@ -1,19 +1,19 @@
 ---
 title: Manuel SpiGes 
 slug: introduction
-description: 
+description: "Sur cette page, vous trouverez les documents techniques utiles au relevé SpiGes."
 keywords: []
 weight: 0
 type: docs
 ---
-
+<!--
 Bienvenue dans le manuel de la plateforme de relevé SpiGes
-<!-->
+
 {{<alert color="info">}}
 Sélectionnez l'un des sujets sur le côté gauche. Le manuel est constamment mis à jour.
 {{</alert>}}
 -->
-[Télécharger la liste des variables SpiGes V1.6: Variables SpiGes](https://github.com/SpiGes/spiges-variable-list/releases/latest/download/do-t-spiges-VL.xlsx)
+Télécharger la liste des variables SpiGes V1.6: [Variables SpiGes](https://github.com/SpiGes/spiges-variable-list/releases/latest/download/do-t-spiges-VL.xlsx)
 
 
 **Version 1.6:**
