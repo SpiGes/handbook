@@ -1,12 +1,13 @@
-# Release Notes - SpiGes Documentation Version [0.42.0]
+# Release Notes - SpiGes Documentation Version [0.43.0]
 
-## Release Date: 2026.12.02
+## Release Date: 2026.12.15
 
 ### New
 
 #### Documentation
 
-- New content added
+- [#385](https://github.com/SpiGes/handbook/issues/385) - Add changes ktr_ank
+- [#384](https://github.com/SpiGes/handbook/issues/384) - Fachkommission Entscheidungen
 
 ## Contributors
 

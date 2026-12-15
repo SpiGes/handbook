@@ -2,6 +2,15 @@
 
 All notable changes to the SpiGes documentation will be documented in this file.
 
+## [0.43.0] - 2026.12.15
+
+### New
+
+#### Documentation
+
+- [#385](https://github.com/SpiGes/handbook/issues/385) - Add changes ktr_ank
+- [#384](https://github.com/SpiGes/handbook/issues/384) - Fachkommission Entscheidungen
+
 ## [0.42.0] - 2026.12.02
 
 ### New
