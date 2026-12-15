@@ -8,11 +8,11 @@ type: docs
 ---
 
 Bienvenue dans le manuel de la plateforme de relevé SpiGes
-
+<!-->
 {{<alert color="info">}}
 Sélectionnez l'un des sujets sur le côté gauche. Le manuel est constamment mis à jour.
 {{</alert>}}
-
+-->
 [Télécharger la liste des variables SpiGes V1.6: Variables SpiGes](https://github.com/SpiGes/spiges-variable-list/releases/latest/download/do-t-spiges-VL.xlsx)
 
 
@@ -51,3 +51,8 @@ Les spécifications du format XML peuvent être téléchargées ci-dessous et co
 [Fichier XML d'exemple 1.5 - Data File](https://github.com/SpiGes/interface-xml/releases/latest/download/do-d-14.04-SPIGES-2025-01.xml)
 
 [Fichier XML d'exemple 1.5 - Identifiers File](https://github.com/SpiGes/interface-xml/releases/latest/download/do-d-14.04-SPIGES-2025-03.xml)
+
+
+{{<alert color="info">}}
+Les variables détaillées des coûts d'utilisation des immobilisations (CUI) seront relevés selon l'OCP à partir des données 2027 (relevé 2028), et non plus selon REKOLE. Les variables de total "ktr_44_vkl" et "ktr_44_rekole" resteront inchangées. 
+{{</alert>}}
