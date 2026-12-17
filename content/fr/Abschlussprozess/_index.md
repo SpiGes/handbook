@@ -27,7 +27,7 @@ L'annulation réinitialise l'ensemble du processus de clôture. Tous les comment
 
 Le fait de forcer une clôture doit rester une exception et ne doit intervenir que si les personnes concernées ne réagissent pas aux demandes qui leur sont adressées pour qu’elles procèdent elles-mêmes à la clôture. Les trois types d’utilisateurs – utilisateur statistique cantonal, utilisateur administratif cantonal et utilisateur OFS – peuvent forcer une clôture. Le système définit alors le niveau sous-jacent sur « Accepté » et clôture le relevé conformément au processus décrit ci-dessus.
 
-La clôture ne peut être lancée par l’utilisateur entreprise que lorsque celui-ci a fourni toutes les parties nécessaires du relevé et que le canton a terminé le contrôle de plausibilité. L’entreprise passe alors, dans la colonne « Clôture », de l’état « En cours » à « Prêt ».
+La clôture ne peut être lancée par l’utilisateur entreprise que lorsque celui-ci a fourni toutes les parties nécessaires du relevé et que le canton a terminé le contrôle de plausibilité. L’entreprise passe alors, dans la colonne « Clôture », de l’état « Ouvert » à « Prêt ».
 
 Les protocoles de contrôle sont établis et acceptés pour chaque hôpital (BURGESV). Si une entreprise regroupe plusieurs hôpitaux, tous les protocoles de contrôle doivent d’abord être acceptés avant que l’ensemble de l’entreprise ne soit clôturé et puisse ainsi passer à l’étape suivante – canton ou OFS.
 
