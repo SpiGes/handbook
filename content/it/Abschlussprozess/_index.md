@@ -27,7 +27,7 @@ Un’eventuale interruzione a questo punto annulla l’intero processo di finali
 
 Il fatto di forzare la finalizzazione deve rimanere un’eccezione e vi si deve fare ricorso solo nel caso in cui le persone responsabili non rispondano alle richieste di procedere autonomamente alla finalizzazione. I tre tipi di utente (utente statistico cantonale, utente amministrativo cantonale e superuser dell’UST) possono forzare la finalizzazione. Facendolo, il sistema imposta il livello sottostante su "Accettato" e lo finalizza secondo il processo descritto sopra.
 
-La finalizzazione può essere avviata dall’utente dell’impresa ospedaliera solo dopo che l’impresa ha compilato tutti i campi obbligatori del questionario e solo una volta che il Cantone ha completato la verifica della plausibilità. A quel punto, nella colonna "Finalizzazione", lo stato dell’impresa passerà da "In corso" a "Pronto".
+La finalizzazione può essere avviata dall’utente dell’impresa ospedaliera solo dopo che l’impresa ha compilato tutti i campi obbligatori del questionario e solo una volta che il Cantone ha completato la verifica della plausibilità. A quel punto, nella colonna "Finalizzazione", lo stato dell’impresa passerà da "In sospeso" a "Pronto".
 
 I rapporti di verifica vengono redatti e accettati per ciascun ospedale (BURGESV). Se un’impresa è composta da più ospedali, occorre che tutti i rapporti di verifica siano stati accettati prima che il processo di finalizzazione per l’intera impresa possa essere considerato concluso e, di conseguenza, si possa passare alla fase successiva (a livello cantonale o dell’UST).
 

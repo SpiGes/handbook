@@ -85,7 +85,7 @@ Vous serez informé par e-mail dès que l’utilisateur OFS aura entièrement cl
 
 | Statut | Signification | Étape suivante |
 |---|---|---|
-| **En cours** | Le processus de clôture n'a pas encore été lancé ou les conditions préalables à la clôture ne sont pas encore remplies. | Terminer les tâches en cours. |
+| **Ouvert** | Le processus de clôture n'a pas encore été lancé ou les conditions préalables à la clôture ne sont pas encore remplies. | Terminer les tâches en cours. |
 | **Prêt** | Toutes les parties du relevé requises ont le statut de clôture « Prêt ». | Ouvrir la vue de clôture et vérifier le rapport d'inspection. |
 | **En attente** | L'utilisateur entreprise a clôturé le relevé. La clôture par le canton ou par l'OFS est encore en attente. | Attendre la clôture complète. |
 | **OK** | Tous les acteurs ont clôturé le relevé de l'entreprise. | Le processus de clôture est entièrement terminé. |

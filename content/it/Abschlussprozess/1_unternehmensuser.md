@@ -1,5 +1,5 @@
 ---
-title: Processo di finalizzazione per gli utenti delle imprese
+title: Processo di finalizzazione per gli utenti delle imprese ospedaliere
 slug: unternehmensuser
 description: "Su questa pagina viene illustrato come gli utenti delle imprese ospedaliere possono eseguire il processo di finalizzazione sulla piattaforma SpiGes."
 weight: 60
@@ -71,11 +71,11 @@ Cliccando su **Sì**, si conferma che i dati sono definitivi e che le verifiche 
 - Viene inviata un’e-mail al Cantone con la richiesta di proseguire con il processo di finalizzazione.
 - Il file ITAR_K® definitivo e firmato potrà essere scaricato non appena il processo di finalizzazione sarà stato completato ed è contrassegnato con lo stato **OK**.
 
-**Stato "In sospeso":** Una volta data la conferma, l’utente dell’impresa ha completato la sua parte del processo di finalizzazione. Tuttavia, i processi di finalizzazione da parte del Cantone o dell’UST devono ancora essere effettuati. Ecco perché la schermata di riepilogo della finalizzazione mostra lo stato "In sospeso". È quindi evidente che il processo di finalizzazione non spetta più all’utente dell’impresa ospedaliera.
+**Stato "In attesa":** Una volta data la conferma, l’utente dell’impresa ha completato la sua parte del processo di finalizzazione. Tuttavia, i processi di finalizzazione da parte del Cantone o dell’UST devono ancora essere effettuati. Ecco perché la schermata di riepilogo della finalizzazione mostra lo stato "In attesa". È quindi evidente che il processo di finalizzazione non spetta più all’utente dell’impresa ospedaliera.
 
 {{<insertImage image="imprese-09.png" class="edge max-w-90">}}
 
-### Come procedere se lo stato è "In sospeso"
+### Come procedere se lo stato è "In attesa"
 
 Per il momento all’utente dell’impresa ospedaliere non occorre fare altro. Deve solo attendere che gli altri soggetti coinvolti abbiano portato a termine i propri compiti e l’intero processo di finalizzazione.
 
@@ -85,9 +85,9 @@ Riceverà una notifica via e-mail non appena l’utente dell’UST avrà finaliz
 
 | Stato | Significato | Tappa successiva |
 |---|---|---|
-| **In corso** | Il processo di finalizzazione non è ancora stato avviato oppure i requisiti per la finalizzazione non sono ancora stati soddisfatti. | Portare a termine i lavori ancora in corso. |
+| **In sospeso** | Il processo di finalizzazione non è ancora stato avviato oppure i requisiti per la finalizzazione non sono ancora stati soddisfatti. | Portare a termine i lavori ancora in corso. |
 | **Pronto** | Tutte le parti della rilevazione necessarie sono contrassegnate con lo stato "Pronto". | Aprire il riepilogo della finalizzazione e controllare il rapporto di ispezione. |
-| **In sospeso** | L’utente dell’impresa ospedaliera ha completato la parte del processo di finalizzazione che era di sua competenza. La finalizzazione da parte del Cantone e quella da parte dell’UST è ancora in sospeso. | Attendere la finalizzazione definitiva. |
+| **In attesa** | L’utente dell’impresa ospedaliera ha completato la parte del processo di finalizzazione che era di sua competenza. La finalizzazione da parte del Cantone e quella da parte dell’UST è ancora in sospeso. | Attendere la finalizzazione definitiva. |
 | **OK** | Tutti i soggetti coinvolti hanno finalizzato la rilevazione relativa all’impresa ospedaliera. | Il processo di finalizzazione è stato completato. |
 
 

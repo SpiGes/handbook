@@ -56,4 +56,4 @@ Una volta che non ci sono più errori in sospeso, la verifica della plausibilit�
 
 {{<insertImage image="einzelfehler-aktionen_it.jpg" class="edge max-w-90">}}
 
-1. Se si desidera eseguire un’azione (accettare, commentare, scaricare il rapporto di verifica o segnalare un errore) relativa a un singolo errore, è possibile eseguirla direttamente nella riga corrispondente all’errore.
+1. Se si desidera eseguire un’azione (accettare, commentare, scaricare il rapporto di ispezione o segnalare un errore) relativa a un singolo errore, è possibile eseguirla direttamente nella riga corrispondente all’errore.
