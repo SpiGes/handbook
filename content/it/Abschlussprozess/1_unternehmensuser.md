@@ -1,5 +1,5 @@
 ---
-title: Processo di finalizzazione per gli utenti delle imprese
+title: Processo di finalizzazione per gli utenti delle imprese ospedaliere
 slug: unternehmensuser
 description: "Su questa pagina viene illustrato come gli utenti delle imprese ospedaliere possono eseguire il processo di finalizzazione sulla piattaforma SpiGes."
 weight: 60
